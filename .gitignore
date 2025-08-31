@@ -1,0 +1,30 @@
+# dependencies
+node_modules/
+
+# builds / cache
+dist/
+build/
+.vite/
+coverage/
+
+# env & local secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# editors & OS junk
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# tooling caches
+.eslintcache
